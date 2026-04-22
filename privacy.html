@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy</title>
+  </head>
+  <body>
+    <h1 id="fast2fa-authenticator-隐私政策">
+      Fast2FA Authenticator — 隐私政策
+    </h1>
+    <p><strong>生效日期：</strong> 2026 年 4 月 21 日</p>
+    <p><strong>应用名称：</strong> Fast2FA Authenticator</p>
+    <p>
+      <strong>开发者说明：</strong>
+      下列说明依据当前版本应用行为整理。若功能有重大变更，请同步更新本政策。
+    </p>
+    <hr />
+    <h2 id="概述">1. 概述</h2>
+    <p>
+      Fast2FA Authenticator（以下简称「本应用」）是一款在
+      <strong>您的 Mac 上本地运行</strong>
+      的双因素认证（2FA）令牌管理工具，用于生成基于时间的一次性密码（TOTP）等。
+    </p>
+    <p>
+      <strong
+        >本应用不会在未经您知情同意的情况下，将您的令牌、密钥或验证码上传至我们的服务器</strong
+      >——本应用
+      <strong>不提供</strong>
+      由开发者运营的账户体系或云端同步服务；与您令牌相关的数据主要保存在您的设备上。
+    </p>
+    <h2 id="我们在设备上处理的信息">2. 我们在设备上处理的信息</h2>
+    <p>
+      为实现核心功能，本应用会在
+      <strong>您的 Mac 本地</strong> 处理或存储以下类型的信息：
+    </p>
+    <table>
+      <colgroup>
+        <col style="width: 33%" />
+        <col style="width: 33%" />
+        <col style="width: 33%" />
+      </colgroup>
+      <thead>
+        <tr>
+          <th>类型</th>
+          <th>用途</th>
+          <th>说明</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>TOTP 密钥（Secret）</strong></td>
+          <td>计算一次性验证码</td>
+          <td>
+            通过系统钥匙串（Keychain）相关机制保存在本机，用于安全存储敏感密钥。
+          </td>
+        </tr>
+        <tr>
+          <td><strong>令牌元数据</strong></td>
+          <td>展示与管理</td>
+          <td>
+            例如发行方名称、账户标签、算法与位数等，用于列表展示与生成验证码；保存在本机应用数据区域。
+          </td>
+        </tr>
+        <tr>
+          <td><strong>恢复码（若您填写）</strong></td>
+          <td>备份与查阅</td>
+          <td>仅当您主动保存时存储在本机，与令牌关联。</td>
+        </tr>
+        <tr>
+          <td><strong>应用设置</strong></td>
+          <td>主题、语言等</td>
+          <td>保存在本机，用于您的个性化偏好。</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>
+      上述数据
+      <strong>仅用于在您的设备上</strong> 提供验证码、列表与设置功能，<strong
+        >不会</strong
+      >
+      由本应用自动发送至开发者服务器（本应用当前实现不包含此类收集逻辑）。
+    </p>
+    <h2 id="系统权限屏幕录制">3. 系统权限：屏幕录制</h2>
+    <p>
+      当您使用 <strong>扫描二维码 / 从屏幕识别 otpauth</strong>
+      等功能时，macOS 可能要求您授予
+      <strong>「屏幕录制」或同类屏幕捕获权限</strong>。
+    </p>
+    <ul>
+      <li>
+        <strong>目的：</strong>
+        截取当前显示器或选定窗口的图像，以便在设备本地识别其中的二维码内容（例如
+        <code>otpauth://</code> 链接）。<br />
+      </li>
+      <li>
+        <strong>范围：</strong>
+        仅在您主动触发扫描时进行；识别在本地通过系统框架完成。<br />
+      </li>
+      <li>
+        <strong>我们不会：</strong>
+        因授予该权限而自动将截屏或屏幕内容上传至互联网；截屏数据用于当次识别后即不再由本应用长期保存（具体以系统与实现为准）。
+      </li>
+    </ul>
+    <p>
+      若您拒绝该权限，您仍可通过手动输入密钥等方式添加令牌（取决于您使用的具体功能入口）。
+    </p>
+    <h2 id="备份导出与导入">4. 备份、导出与导入</h2>
+    <p>
+      若您使用 <strong>导出 / 备份 / 导入</strong>
+      功能，相关数据会以您选择的方式（例如文件）保存在
+      <strong>您指定的位置</strong> 或由您复制到其他介质。
+    </p>
+    <ul>
+      <li>
+        请您自行保管导出文件，其中可能包含
+        <strong>高敏感</strong> 的密钥信息。<br />
+      </li>
+      <li>
+        开发者
+        <strong>无法访问</strong> 您导出到个人文件夹、云盘或邮件中的文件。
+      </li>
+    </ul>
+    <h2 id="网络传输与第三方服务">5. 网络传输与第三方服务</h2>
+    <ul>
+      <li>本应用的核心验证码计算在 <strong>本地</strong> 完成。<br /></li>
+      <li>
+        当前版本
+        <strong>不包含</strong> 用于广告追踪、统计分析或崩溃上报的第三方
+        SDK（以您所使用构建为准；若您日后集成此类服务，须更新本政策并征得适用同意）。<br />
+      </li>
+      <li>
+        依赖的密码学库仅用于在本地计算 TOTP，<strong>不会</strong>
+        将您的密钥发往该库的远程服务器。
+      </li>
+    </ul>
+    <h2 id="儿童隐私">6. 儿童隐私</h2>
+    <p>
+      本应用面向需要双因素认证的 <strong>一般用户</strong>，不面向 13
+      周岁以下儿童收集个人信息。若您为监护人且发现儿童向我们提供了信息，请通过下方联系方式与我们联系，我们将依法处理。
+    </p>
+    <h2 id="您的权利与数据删除">7. 您的权利与数据删除</h2>
+    <ul>
+      <li>您可随时在应用内 <strong>删除</strong> 单个令牌或相关数据。<br /></li>
+      <li>
+        卸载应用前，若需彻底清除数据，请结合系统设置（钥匙串、应用支持目录等）自行清理，或参考
+        Apple 文档。<br />
+      </li>
+      <li>
+        因数据存储于您的设备，开发者
+        <strong>无法</strong> 远程代为删除您设备上的数据。
+      </li>
+    </ul>
+    <h2 id="政策变更">8. 政策变更</h2>
+    <p>
+      我们可能因功能更新或法规要求修订本政策。更新后的版本将发布在相同或替代页面，<strong>重大变更时建议您重新阅读</strong>。继续使用本应用即表示您理解更新后的条款（若适用法律要求单独同意，以适用法律为准）。
+    </p>
+    <h2 id="联系我们">9. 联系我们</h2>
+    <p>如有关于本隐私政策的疑问，请通过以下方式联系：</p>
+    <ul>
+      <li>
+        <strong>电子邮箱：</strong>
+        <a href="mailto:x555666777@qq.com">x555666777@qq.com</a><br />
+      </li>
+    </ul>
+    <hr />
+    <h1 id="fast2fa-authenticator-privacy-policy">
+      Fast2FA Authenticator — Privacy Policy
+    </h1>
+    <p><strong>Effective date:</strong> April 21, 2026</p>
+    <p><strong>App name:</strong> Fast2FA Authenticator</p>
+    <p>
+      <strong>Note for the publisher:</strong> Update this policy when features
+      change materially.
+    </p>
+    <hr />
+    <h2 id="summary">1. Summary</h2>
+    <p>
+      Fast2FA Authenticator (the “App”) is a
+      <strong>locally executed</strong> macOS application for managing
+      second-factor authentication tokens and generating time-based one-time
+      passwords (TOTP).
+    </p>
+    <p>
+      The App <strong>does not upload</strong> your secrets or one-time codes to
+      servers operated by the developer in the background. The App
+      <strong>does not provide</strong> a developer-operated account system or
+      cloud sync; token-related data stays primarily
+      <strong>on your Mac</strong>.
+    </p>
+    <h2 id="information-processed-on-your-device">
+      2. Information processed on your device
+    </h2>
+    <p>
+      To provide core features, the App may process or store on
+      <strong>your Mac</strong>:
+    </p>
+    <table>
+      <colgroup>
+        <col style="width: 37%" />
+        <col style="width: 33%" />
+        <col style="width: 29%" />
+      </colgroup>
+      <thead>
+        <tr>
+          <th>Category</th>
+          <th>Purpose</th>
+          <th>Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>TOTP shared secret</strong></td>
+          <td>Generate one-time codes</td>
+          <td>Stored using the system Keychain APIs on your device.</td>
+        </tr>
+        <tr>
+          <td><strong>Token metadata</strong></td>
+          <td>Display and management</td>
+          <td>
+            E.g. issuer name, account label, algorithm, digit count—stored in
+            local app storage.
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Recovery codes (if you add them)</strong></td>
+          <td>Your backup reference</td>
+          <td>Stored locally when you choose to save them.</td>
+        </tr>
+        <tr>
+          <td><strong>App preferences</strong></td>
+          <td>Theme, language, etc.</td>
+          <td>Stored locally.</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>
+      This data is used <strong>only on your device</strong> to show codes and
+      settings. The current implementation does
+      <strong>not</strong> automatically send this data to the developer’s
+      servers.
+    </p>
+    <h2 id="screen-capture-permission">3. Screen capture permission</h2>
+    <p>
+      When you use <strong>QR scanning from screen</strong> features, macOS may
+      ask for <strong>Screen Recording</strong> (or equivalent) permission.
+    </p>
+    <ul>
+      <li>
+        <strong>Purpose:</strong> Capture the main display or a selected window
+        image <strong>locally</strong> to detect QR codes (e.g. <code
+          >otpauth://</code
+        >
+        payloads).<br />
+      </li>
+      <li>
+        <strong>Scope:</strong> Triggered when <strong>you</strong> start a
+        scan; recognition runs on-device.<br />
+      </li>
+      <li>
+        <strong>We do not:</strong> Use this permission to upload screenshots or
+        screen content to the internet; captured frames are used for the
+        recognition pass and are not retained long-term by the App for that
+        purpose (subject to OS behavior).
+      </li>
+    </ul>
+    <p>
+      If you deny permission, you may still add tokens by manual entry where the
+      UI allows.
+    </p>
+    <h2 id="export-backup-and-import">4. Export, backup, and import</h2>
+    <p>
+      If you use <strong>export / backup / import</strong>, data is written to
+      <strong>locations you choose</strong> (e.g. a file on disk). You are
+      responsible for protecting those files—they may contain
+      <strong>highly sensitive</strong> secrets. The developer
+      <strong>cannot access</strong> files you store on your computer or in your
+      own cloud services.
+    </p>
+    <h2 id="networking-and-third-parties">5. Networking and third parties</h2>
+    <ul>
+      <li>OTP generation runs <strong>locally</strong>.<br /></li>
+      <li>
+        The current build <strong>does not include</strong> advertising,
+        analytics, or crash-reporting SDKs (verify your shipped binary; update
+        this policy if you add any).<br />
+      </li>
+      <li>
+        Cryptographic dependencies are used <strong>only for local</strong> TOTP
+        computation and do not send your secrets to remote servers for that
+        purpose.
+      </li>
+    </ul>
+    <h2 id="children">6. Children</h2>
+    <p>
+      The App is intended for general users who need 2FA. It is
+      <strong>not</strong> directed at children under 13, and we do not
+      knowingly collect personal information from children. If you believe a
+      child has provided information, contact us using the details below.
+    </p>
+    <h2 id="your-choices-and-deletion">7. Your choices and deletion</h2>
+    <ul>
+      <li>
+        You may <strong>delete</strong> tokens inside the App at any time.<br />
+      </li>
+      <li>
+        To fully remove data before uninstalling, use system tools (Keychain,
+        Application Support folders, etc.) as appropriate. The developer
+        <strong>cannot</strong> remotely erase data on your Mac.
+      </li>
+    </ul>
+    <h2 id="changes">8. Changes</h2>
+    <p>
+      We may update this policy for new features or legal requirements. The
+      updated version will be posted here;
+      <strong>material changes</strong> warrant a fresh read. Continued use may
+      constitute acceptance where permitted by law.
+    </p>
+    <h2 id="contact">9. Contact</h2>
+    <p>For questions about this privacy policy:</p>
+    <ul>
+      <li>
+        <strong>Email:</strong>
+        <a href="mailto:x555666777@qq.com">x555666777@qq.com</a><br />
+      </li>
+    </ul>
+  </body>
+</html>
